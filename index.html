@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Black Bull Fitness Studio</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+    <!-- SECTION 1 — NAVIGATION -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <img src="logo.jpg?v=3" alt="Black Bull Logo" class="logo-img">
+                <div class="logo-text">
+                    <span class="logo-title">BLACK BULL</span>
+                    <span class="logo-subtitle">FITNESS STUDIO</span>
+                </div>
+            </a>
+            <div class="nav-links desktop-nav">
+                <a href="#hero">Home</a>
+                <a href="#programs">Programs</a>
+                <a href="#membership">Membership</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#location">Contact</a>
+                <a href="#membership" class="btn btn-primary nav-cta">Join Now</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+    <div class="mobile-menu-overlay" id="mobileMenu">
+        <div class="mobile-menu-content">
+            <button class="close-menu-btn" id="closeMenuBtn"><i data-lucide="x"></i></button>
+            <a href="#hero" class="mobile-link">Home</a>
+            <a href="#programs" class="mobile-link">Programs</a>
+            <a href="#membership" class="mobile-link">Membership</a>
+            <a href="#reviews" class="mobile-link">Reviews</a>
+            <a href="#location" class="mobile-link">Contact</a>
+            <a href="#membership" class="btn btn-primary mobile-link" style="margin-top: 1rem; display: inline-block;">Join Now</a>
+        </div>
+    </div>
+
+    <!-- SECTION 2 — HERO -->
+    <header class="hero" id="hero">
+        <div class="hero-texture"></div>
+        <div class="container hero-container">
+            <div class="hero-content fade-in">
+                <span class="hero-label">ALUVA'S PREMIER UNISEX FITNESS STUDIO</span>
+                <h1 class="hero-title">FORGE YOUR<br>STRONGEST SELF</h1>
+                <p class="hero-subtitle">Expert trainers. State-of-the-art equipment.<br>A gym that pushes you beyond your limits —<br>every single session.</p>
+                <div class="hero-actions">
+                    <a href="#membership" class="btn btn-primary">JOIN NOW <i data-lucide="arrow-right" class="icon-inline"></i></a>
+                    <a href="#programs" class="btn btn-outline">VIEW BENEFITS</a>
+                </div>
+                <div class="hero-trust">
+                    <span><i data-lucide="star" class="star-icon"></i> <span class="dynamic-rating">4.7</span> Rating</span>
+                    <span class="divider hide-mobile">|</span>
+                    <span class="hide-mobile">50+ Members</span>
+                    <span class="divider">|</span>
+                    <span>Expert Trainers</span>
+                    <span class="divider">|</span>
+                    <span>Unisex Gym</span>
+                </div>
+            </div>
+            <div class="hero-visual fade-in">
+                <div class="hero-image-placeholder">
+                    <div class="hero-gradient-overlay"></div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-bottom-bar">
+            <marquee behavior="scroll" direction="left" scrollamount="5" class="marquee-content">
+                STRENGTH TRAINING &bull; CARDIO &bull; FUNCTIONAL FITNESS &bull; PERSONAL COACHING &bull; WEIGHT LOSS &bull; MUSCLE BUILDING &bull; PRE-WEDDING FITNESS &bull; INJURY REHAB &bull; 
+                STRENGTH TRAINING &bull; CARDIO &bull; FUNCTIONAL FITNESS &bull; PERSONAL COACHING &bull; WEIGHT LOSS &bull; MUSCLE BUILDING &bull; PRE-WEDDING FITNESS &bull; INJURY REHAB
+            </marquee>
+        </div>
+    </header>
+
+    <!-- SECTION 3 — SOCIAL PROOF BAR -->
+    <section class="social-proof">
+        <div class="container social-proof-grid">
+            <div class="stat-item fade-in">
+                <div class="stat-number"><span class="dynamic-rating">4.7</span> <i data-lucide="star" class="icon-inline star-icon"></i></div>
+                <div class="stat-label">Google Rating</div>
+            </div>
+            <div class="stat-item fade-in" style="transition-delay: 100ms">
+                <div class="stat-number">50+</div>
+                <div class="stat-label">Member Reviews</div>
+            </div>
+            <div class="stat-item fade-in" style="transition-delay: 200ms">
+                <div class="stat-number">6+</div>
+                <div class="stat-label">Years of Excellence</div>
+            </div>
+            <div class="stat-item fade-in" style="transition-delay: 300ms">
+                <div class="stat-number">2x</div>
+                <div class="stat-label">Daily Training Sessions</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4 — ABOUT / WHY BLACK BULL -->
+    <section class="about section-spacing" id="about">
+        <div class="container">
+            <div class="section-header text-center fade-in">
+                <span class="tag">WHY CHOOSE US</span>
+                <h2 class="section-title">More Than a Gym.<br>A Transformation Hub.</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card fade-in">
+                    <div class="feature-icon"><i data-lucide="dumbbell"></i></div>
+                    <h3 class="feature-title">Expert Trainers</h3>
+                    <p class="feature-desc">Our certified coaches design personalized programs for your specific goals — fat loss, strength, or rehab.</p>
+                </div>
+                <div class="feature-card fade-in" style="transition-delay: 100ms">
+                    <div class="feature-icon"><i data-lucide="sparkles"></i></div>
+                    <h3 class="feature-title">Clean & Spacious</h3>
+                    <p class="feature-desc">Aluva's most well-maintained fitness studio. Bright, hygienic, and fully equipped.</p>
+                </div>
+                <div class="feature-card fade-in" style="transition-delay: 200ms">
+                    <div class="feature-icon"><i data-lucide="flame"></i></div>
+                    <h3 class="feature-title">Motivating Atmosphere</h3>
+                    <p class="feature-desc">A community that pushes you, supports you, and celebrates every win.</p>
+                </div>
+            </div>
+            <div class="location-highlight fade-in">
+                <p><em>"Located at Surya Square, Seminary Padi, Aluva — minutes from NH47. Open 6 days a week with dual training sessions."</em></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5 — PROGRAMS -->
+    <section class="programs section-spacing bg-alt" id="programs">
+        <div class="container">
+            <div class="section-header text-center fade-in">
+                <span class="tag">OUR PROGRAMS</span>
+                <h2 class="section-title">Training Built Around You</h2>
+            </div>
+            <div class="programs-grid">
+                <div class="program-card fade-in">
+                    <h3 class="program-title"><i data-lucide="biceps-flexed" class="icon-inline"></i> Strength & Conditioning</h3>
+                    <p class="program-desc">Build raw power and athletic performance</p>
+                </div>
+                <div class="program-card fade-in" style="transition-delay: 50ms">
+                    <h3 class="program-title"><i data-lucide="activity" class="icon-inline"></i> Functional Training</h3>
+                    <p class="program-desc">Move better, perform better in everyday life</p>
+                </div>
+                <div class="program-card fade-in" style="transition-delay: 100ms">
+                    <h3 class="program-title"><i data-lucide="gem" class="icon-inline"></i> Pre-Wedding Fitness Pack</h3>
+                    <p class="program-desc">Look and feel your absolute best on your big day</p>
+                </div>
+                <div class="program-card fade-in" style="transition-delay: 150ms">
+                    <h3 class="program-title"><i data-lucide="baby" class="icon-inline"></i> Maternity Fitness (PGRM)</h3>
+                    <p class="program-desc">Safe, expert-guided fitness through pregnancy</p>
+                </div>
+                <div class="program-card fade-in" style="transition-delay: 200ms">
+                    <h3 class="program-title"><i data-lucide="heart-pulse" class="icon-inline"></i> Injury & Rehab</h3>
+                    <p class="program-desc">Structured recovery to get you back stronger</p>
+                </div>
+                <div class="program-card fade-in" style="transition-delay: 250ms">
+                    <h3 class="program-title"><i data-lucide="target" class="icon-inline"></i> 1-to-1 Personal Coaching</h3>
+                    <p class="program-desc">Dedicated trainer. Personalized plan. Maximum results.</p>
+                </div>
+            </div>
+            <div class="programs-footer text-center fade-in">
+                <p><em>"Not sure which program fits you?"</em></p>
+                <a href="#join-now" class="btn btn-outline" style="margin-top: 1rem;">Talk to a Trainer</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6 — MEMBERSHIP PRICING -->
+    <section class="pricing section-spacing" id="membership">
+        <div class="container">
+            <div class="section-header text-center fade-in">
+                <span class="tag">MEMBERSHIP PLANS</span>
+                <h2 class="section-title">Simple, Transparent Pricing<br>— No Hidden Fees</h2>
+            </div>
+            <div class="pricing-grid">
+                <!-- Card 1 -->
+                <div class="pricing-card gold-border fade-in">
+                    <h3 class="pricing-card-title">Individual Membership</h3>
+                    <table class="pricing-table">
+                        <thead><tr><th>Duration</th><th>Price</th></tr></thead>
+                        <tbody>
+                            <tr><td>1 Month</td><td>₹2,000</td></tr>
+                            <tr><td>3 Months</td><td>₹5,000</td></tr>
+                            <tr><td>6 Months</td><td>₹8,000</td></tr>
+                            <tr class="highlight-row"><td>1 Year <span class="badge gold-badge">BEST VALUE</span></td><td>₹11,000</td></tr>
+                            <tr><td>1 Month Students <br><small>(Below 20)</small></td><td>₹1,500</td></tr>
+                        </tbody>
+                    </table>
+                    <div style="margin-top: 2rem; text-align: center;">
+                        <a href="#join-now" class="btn btn-outline" style="width: 100%;">Enquire</a>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="pricing-card red-border fade-in" style="transition-delay: 100ms">
+                    <span class="badge red-badge absolute-badge">TRAIN TOGETHER</span>
+                    <h3 class="pricing-card-title">Couple Membership</h3>
+                    <table class="pricing-table">
+                        <thead><tr><th>Duration</th><th>Price</th></tr></thead>
+                        <tbody>
+                            <tr><td>1 Month</td><td>₹3,500</td></tr>
+                            <tr><td>3 Months</td><td>₹9,000</td></tr>
+                            <tr><td>6 Months</td><td>₹15,000</td></tr>
+                            <tr><td>1 Year</td><td>₹20,000</td></tr>
+                        </tbody>
+                    </table>
+                    <div style="margin-top: 2rem; text-align: center;">
+                        <a href="#join-now" class="btn btn-outline" style="width: 100%; border-color: var(--accent-secondary); color: var(--accent-secondary);">Enquire</a>
+                    </div>
+                </div>
+            </div>
+            <div class="military-banner fade-in">
+                <i data-lucide="medal" class="icon-inline"></i> 
+                <strong>20% Discount for Active Military & Ex-Military Personnel</strong> — Our salute to those who serve.
+            </div>
+            <div class="text-center fade-in" style="margin-top: 2.5rem;">
+                <a href="#location" class="btn btn-primary btn-large">Get Your Membership Today <i data-lucide="arrow-right" class="icon-inline"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 7 — TESTIMONIALS -->
+    <section class="testimonials section-spacing bg-alt" id="reviews">
+        <div class="container">
+            <div class="section-header text-center fade-in">
+                <span class="tag">MEMBER STORIES</span>
+                <h2 class="section-title">Real People. Real Results.</h2>
+                <div class="rating-summary">
+                    <span class="stars"><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i></span>
+                    <strong><span class="dynamic-rating">4.7</span> out of 5</strong> — Based on <span class="dynamic-reviews-count">50</span>+ Google Reviews
+                </div>
+            </div>
+
+            <div class="testimonials-carousel fade-in" id="testimonialCarousel">
+                <div class="testimonial-card"><div class="review-header"><div class="avatar bg-sp border-gold">SP</div><div class="reviewer-info"><div class="reviewer-name">Safeeda va Pallathu</div><div class="review-stars"><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i></div></div></div><p class="review-text">"This gym is AMAZING! The state-of-the-art equipment, knowledgeable trainers, and energetic vibe make every workout a blast."</p><div class="review-footer">✓ Verified Google Review</div></div>
+                <div class="testimonial-card"><div class="review-header"><div class="avatar bg-jp border-red">JP</div><div class="reviewer-info"><div class="reviewer-name">Jaydeep P.M.</div><div class="review-stars"><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i></div></div></div><p class="review-text">"Fantastic gym with a welcoming atmosphere. Trainer Aslam is incredibly knowledgeable and motivating — he customizes every workout to fit my goals."</p><div class="review-footer">✓ Verified Google Review</div></div>
+                <div class="testimonial-card"><div class="review-header"><div class="avatar bg-nm border-gold">NM</div><div class="reviewer-info"><div class="reviewer-name">Navya Milton</div><div class="review-stars"><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i></div></div></div><p class="review-text">"Black Bull is an excellent place to work out. Anu's motivation and guidance make every session truly exceptional."</p><div class="review-footer">✓ Verified Google Review</div></div>
+                <div class="testimonial-card"><div class="review-header"><div class="avatar bg-nn border-red">NN</div><div class="reviewer-info"><div class="reviewer-name">Nithya Narayan</div><div class="review-stars"><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i></div></div></div><p class="review-text">"Very friendly staff. The trainers really look into your personal goals and help you achieve them step by step."</p><div class="review-footer">✓ Verified Google Review</div></div>
+                <div class="testimonial-card"><div class="review-header"><div class="avatar bg-aj border-gold">AJ</div><div class="reviewer-info"><div class="reviewer-name">Amrutha Jayakumar</div><div class="review-stars"><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i></div></div></div><p class="review-text">"Well-maintained, clean, and spacious with great variety of equipment. The staff are always friendly and helpful."</p><div class="review-footer">✓ Verified Google Review</div></div>
+                <div class="testimonial-card"><div class="review-header"><div class="avatar bg-mp border-red">MP</div><div class="reviewer-info"><div class="reviewer-name">Malavika Prahlad 🏅 Local Guide</div><div class="review-stars"><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i></div></div></div><p class="review-text">"Best-in-class facilities and responsible management. Cleanliness and hygiene are the top priority here."</p><div class="review-footer">✓ Verified Google Review</div></div>
+            </div>
+            
+            <div class="carousel-indicators hide-desktop" id="carouselIndicators"></div>
+            <div class="testimonials-footer text-center fade-in">
+                <p><em>"Join hundreds of members already transforming at Black Bull."</em></p>
+                <div style="margin-top: 1rem; margin-bottom: 1.5rem;">
+                    <a href="#membership" class="btn btn-primary">Start Your Journey <i data-lucide="arrow-right" class="icon-inline"></i></a>
+                </div>
+                <a href="#" class="link-muted"><i data-lucide="external-link" class="icon-inline" style="width: 14px; height: 14px;"></i> Read all reviews on Google</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 8 — TIMINGS & LOCATION -->
+    <section class="location-section section-spacing" id="location">
+        <div class="container">
+            <div class="location-grid">
+                <!-- Hours Card -->
+                <div class="info-card fade-in">
+                    <h3 class="info-card-title"><i data-lucide="clock" class="icon-inline"></i> GYM TIMINGS</h3>
+                    <div class="hours-content">
+                        <div class="day-group">
+                            <div class="day-label">Monday – Saturday</div>
+                            <div class="time-row"><span class="time-icon">🌅</span> Morning : <span class="time-highlight">5:30 AM – 10:00 AM</span></div>
+                            <div class="time-row"><span class="time-icon">🌆</span> Evening : <span class="time-highlight">4:00 PM – 9:30 PM</span></div>
+                        </div>
+                        <div class="day-group">
+                            <div class="day-label">Sunday: <span class="time-highlight">CLOSED</span></div>
+                        </div>
+                    </div>
+                    <div class="status-badge" id="liveStatus">● checking status...</div>
+                </div>
+                <!-- Location Card -->
+                <div class="info-card fade-in" style="transition-delay: 100ms">
+                    <h3 class="info-card-title"><i data-lucide="map-pin" class="icon-inline"></i> Black Bull Fitness Studio</h3>
+                    <div class="address-content">Surya Square, Seminary Padi<br>NH47, Mangalapuzha Bridge<br>Aluva, Kerala — 683102</div>
+                    <div class="contact-info">
+                        <div class="contact-row"><i data-lucide="phone"></i> 096569 72334</div>
+                        <div class="contact-row"><i data-lucide="message-circle"></i> WhatsApp Available</div>
+                    </div>
+                    <div class="location-actions">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Black+Bull+Fitness+Studio+Aluva+Kerala" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm"><i data-lucide="map" class="icon-inline"></i> Get Directions</a>
+                        <a href="tel:09656972334" class="btn btn-primary btn-sm"><i data-lucide="phone" class="icon-inline"></i> Call Now</a>
+                    </div>
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3928.186255152345!2d76.3402!3d10.1118!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTDCsDA2JzQyLjUiTiA3NsKwMjAnMzkuNCJF!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin" width="100%" height="150" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 9 — FINAL CTA BANNER -->
+    <section class="final-cta" id="join-now">
+        <div class="cta-texture"></div>
+        <div class="container text-center fade-in">
+            <h2 class="cta-title">READY TO BUILD THE<br>BEST VERSION OF YOU?</h2>
+            <p class="cta-subtitle">Join Aluva's most trusted unisex fitness studio today.<br>Expert coaches. Premium equipment. Real results.</p>
+            <div class="cta-actions">
+                <a href="tel:09656972334" class="btn btn-primary">JOIN NOW — CALL US</a>
+                <a href="https://wa.me/919656972334" class="btn btn-outline-white" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
+            </div>
+            <p class="cta-note"><em>Walk in during working hours or call us to schedule a free tour.</em></p>
+        </div>
+    </section>
+
+    <!-- SECTION 10 — FOOTER -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="#" class="footer-logo">
+                    <img src="logo.jpg?v=3" alt="Black Bull Logo" class="logo-img" style="width:30px; height:30px;">
+                    BLACK BULL
+                </a>
+                <p class="footer-tagline"><em>Aluva's Premier Unisex Fitness Studio</em></p>
+            </div>
+            <div class="footer-col links-col">
+                <a href="#hero">Home</a>
+                <a href="#programs">Programs</a>
+                <a href="#membership">Membership</a>
+                <a href="#reviews">Reviews</a>
+            </div>
+            <div class="footer-col info-col">
+                <p><i data-lucide="map-pin" class="icon-inline"></i> Surya Square, Seminary Padi, Aluva</p>
+                <p><i data-lucide="phone" class="icon-inline"></i> 096569 72334</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container text-center">
+                &copy; 2025 Black Bull Fitness Studio. All Rights Reserved. | Aluva, Kerala
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js?v=2"></script>
+    <!-- Google Places API for Live Rating Update -->
+    <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY_HERE&libraries=places&callback=initLiveRating" async defer></script>
+</body>
+</html>
